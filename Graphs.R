@@ -47,7 +47,7 @@ mv2 <- data.frame(
   Error = c(v500[2], v400[2], v300[2], v250[2], v200[2])
 )
 View(mv2)
-ggplot(mv2, aes(Mass, Velocity)) + geom_point() + labs(title="Velocity Over Mass", caption="Figure 1: Velocity over mass") + xlab("Mass (kg)") + ylab("Velocity (ms⁻¹)") + theme_bw() + theme(plot.caption = element_text(hjust = 0.5), plot.title = element_text(hjust=0.5)) 
+ggplot(mv2, aes(Mass, Velocity)) + geom_point() + labs(title="Velocity Over Mass", caption="Figure 1: Velocity over mass") + xlab("Mass (kg)") + ylab("Velocity (ms⁻¹)") + theme_bw() + theme(plot.caption = element_text(hjust = 0.5), plot.title = element_text(hjust=0.5)) + xlim(0, 0.6) + ylim(0, 1.6)
 
 
 a <- mv2$Error
