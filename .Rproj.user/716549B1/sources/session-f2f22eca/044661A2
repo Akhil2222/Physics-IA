@@ -1,0 +1,27 @@
+{
+    "id": "044661A2",
+    "path": "/cloud/project/Graphs.R",
+    "project_path": "Graphs.R",
+    "type": "r_source",
+    "hash": "959859183",
+    "contents": "",
+    "dirty": false,
+    "created": 1755066942010.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "44,0",
+        "scrollLine": "40"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1760710003,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1760710003008,
+    "read_only": false,
+    "read_only_alternatives": []
+}
